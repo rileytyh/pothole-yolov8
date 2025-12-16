@@ -1,0 +1,21 @@
+# --- secrets / tokens ---
+kaggle.json
+
+# --- datasets (do NOT submit full datasets) ---
+data/potholes/
+data/bad_images/
+
+# --- model weights (large files) ---
+*.pt
+
+# --- python cache ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# --- OS / editor ---
+.DS_Store
+.vscode/
+
+# --- archives (final submission zip ONLY) ---
+*.zip
